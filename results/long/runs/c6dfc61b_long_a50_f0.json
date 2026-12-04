@@ -1,0 +1,25 @@
+{
+ "id": "c6dfc61b",
+ "cfg": {
+  "fam": "dino_s",
+  "kind": "siam",
+  "arch": "vit_small_patch14_dinov2.lvd142m",
+  "size": 154,
+  "lr_bb": 5e-05,
+  "lam": 1.0,
+  "smoothing": 0.1,
+  "drop": 0.3,
+  "lr_head": 0.001,
+  "wd": 0.05,
+  "cache": "tight"
+ },
+ "fold": 0,
+ "alpha": 0.5,
+ "steps": 10202,
+ "tta": 4,
+ "val_f1_raw": 0.7285407604842034,
+ "test_f1_raw_monitor": 0.7752173977966543,
+ "sec_train": 2958.317379951477,
+ "sec_total": 3243.639494895935,
+ "probs": "/kaggle/working/long/probs/c6dfc61b_long_a50_f0.npz"
+}

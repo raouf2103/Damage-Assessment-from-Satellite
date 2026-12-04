@@ -1,0 +1,49 @@
+{
+  "models": [
+    "cnx160",
+    "dino126"
+  ],
+  "protocol": "A (official split), train_bal -> test, fold 0 of GroupKFold(5) by image",
+  "val_oof_macro_f1": 0.772249113512293,
+  "test_macro_f1_raw": 0.754976349275909,
+  "test_macro_f1_prior_corrected": 0.7786350087925683,
+  "test_macro_f1_tuned_offsets": 0.7834183195291019,
+  "tuned_offsets_log_space": [
+    0.0,
+    0.3,
+    -0.3,
+    0.0
+  ],
+  "per_class_f1_tuned": [
+    0.9544,
+    0.6002,
+    0.7287,
+    0.8503
+  ],
+  "confusion_tuned": [
+    [
+      10935,
+      380,
+      54,
+      45
+    ],
+    [
+      394,
+      816,
+      94,
+      24
+    ],
+    [
+      101,
+      166,
+      744,
+      59
+    ],
+    [
+      70,
+      29,
+      80,
+      872
+    ]
+  ]
+}

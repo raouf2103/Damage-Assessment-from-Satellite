@@ -1,0 +1,30 @@
+{
+ "id": "6089e2e3",
+ "cfg": {
+  "fam": "r50_fpn",
+  "kind": "fpn",
+  "arch": "resnet50.a1_in1k",
+  "size": 160,
+  "lr_bb": 0.0002,
+  "lam": 0.5,
+  "smoothing": 0.0,
+  "drop": 0.1,
+  "lr_head": 0.001,
+  "wd": 0.05,
+  "cache": "tight"
+ },
+ "epochs": 3,
+ "fold": 0,
+ "frac": 0.5,
+ "tta": 1,
+ "status": "ok",
+ "val_f1": 0.7586940279756693,
+ "val_per_class": [
+  0.7798,
+  0.6233,
+  0.7233,
+  0.9084
+ ],
+ "sec_per_epoch_full": 212.310875415802,
+ "sec_total": 341.32233929634094
+}

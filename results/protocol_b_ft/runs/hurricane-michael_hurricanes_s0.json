@@ -1,0 +1,52 @@
+{
+ "name": "hurricane-michael_hurricanes_s0",
+ "held": "hurricane-michael",
+ "variant": "hurricanes",
+ "seed": 0,
+ "steps": 3000,
+ "alpha": 1.0,
+ "id": "c6dfc61b",
+ "n_train": 24718,
+ "n_test": 1547,
+ "macro_f1": 0.2711817144234655,
+ "per_class_f1": [
+  0.5341,
+  0.2875,
+  0.1283,
+  0.1348
+ ],
+ "majority_macro_f1": 0.19914430182808246,
+ "confusion": [
+  [
+   446,
+   425,
+   79,
+   74
+  ],
+  [
+   157,
+   141,
+   39,
+   29
+  ],
+  [
+   38,
+   39,
+   17,
+   16
+  ],
+  [
+   5,
+   10,
+   20,
+   12
+  ]
+ ],
+ "test_class_counts": [
+  1024,
+  366,
+  110,
+  47
+ ],
+ "sec_total": 836.3101658821106
+}

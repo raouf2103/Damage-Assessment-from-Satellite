@@ -1,0 +1,52 @@
+{
+ "name": "hurricane-harvey_hurricanes_s0",
+ "held": "hurricane-harvey",
+ "variant": "hurricanes",
+ "seed": 0,
+ "steps": 3000,
+ "alpha": 1.0,
+ "id": "c6dfc61b",
+ "n_train": 21493,
+ "n_test": 2128,
+ "macro_f1": 0.2263658626209346,
+ "per_class_f1": [
+  0.6541,
+  0.136,
+  0.0031,
+  0.1124
+ ],
+ "majority_macro_f1": 0.1764974156278504,
+ "confusion": [
+  [
+   985,
+   159,
+   3,
+   14
+  ],
+  [
+   216,
+   34,
+   0,
+   2
+  ],
+  [
+   597,
+   49,
+   1,
+   4
+  ],
+  [
+   53,
+   6,
+   0,
+   5
+  ]
+ ],
+ "test_class_counts": [
+  1161,
+  252,
+  651,
+  64
+ ],
+ "sec_total": 840.4769399166107
+}

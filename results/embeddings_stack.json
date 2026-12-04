@@ -1,0 +1,44 @@
+{
+  "protocol": "A (official split), train_bal -> test, single seed",
+  "stack": {
+    "macro_f1_raw": 0.675741945841807,
+    "macro_f1_prior_corrected": 0.683088945629752,
+    "per_class_f1": [
+      0.9304,
+      0.3967,
+      0.6203,
+      0.785
+    ],
+    "confusion": [
+      [
+        10965,
+        319,
+        71,
+        59
+      ],
+      [
+        718,
+        438,
+        110,
+        62
+      ],
+      [
+        318,
+        90,
+        588,
+        74
+      ],
+      [
+        156,
+        33,
+        57,
+        805
+      ]
+    ]
+  },
+  "base_models_test_f1": {
+    "lr_dinov2_vits14": 0.6401336772674477,
+    "lr_resnet50": 0.6416839212209333,
+    "xgb_pca": 0.6447692726189034
+  }
+}

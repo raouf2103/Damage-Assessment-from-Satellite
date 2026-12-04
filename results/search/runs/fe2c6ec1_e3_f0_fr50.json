@@ -1,0 +1,30 @@
+{
+ "id": "fe2c6ec1",
+ "cfg": {
+  "fam": "effb3",
+  "kind": "siam",
+  "arch": "efficientnet_b3.ra2_in1k",
+  "size": 192,
+  "lr_bb": 0.0006,
+  "lam": 2.0,
+  "smoothing": 0.0,
+  "drop": 0.3,
+  "lr_head": 0.001,
+  "wd": 0.05,
+  "cache": "z96"
+ },
+ "epochs": 3,
+ "fold": 0,
+ "frac": 0.5,
+ "tta": 1,
+ "status": "ok",
+ "val_f1": 0.7496781706226646,
+ "val_per_class": [
+  0.7713,
+  0.6152,
+  0.7155,
+  0.8966
+ ],
+ "sec_per_epoch_full": 300.0806511243184,
+ "sec_total": 483.9767236709595
+}

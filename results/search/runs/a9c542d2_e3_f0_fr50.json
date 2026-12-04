@@ -1,0 +1,30 @@
+{
+ "id": "a9c542d2",
+ "cfg": {
+  "fam": "cnx_t",
+  "kind": "siam",
+  "arch": "convnext_tiny.fb_in22k_ft_in1k",
+  "size": 128,
+  "lr_bb": 5e-05,
+  "lam": 0.5,
+  "smoothing": 0.0,
+  "drop": 0.1,
+  "lr_head": 0.001,
+  "wd": 0.05,
+  "cache": "z96"
+ },
+ "epochs": 3,
+ "fold": 0,
+ "frac": 0.5,
+ "tta": 1,
+ "status": "ok",
+ "val_f1": 0.7419482983148004,
+ "val_per_class": [
+  0.7607,
+  0.6049,
+  0.7057,
+  0.8966
+ ],
+ "sec_per_epoch_full": 140.11967976888022,
+ "sec_total": 223.5430498123169
+}

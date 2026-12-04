@@ -1,0 +1,30 @@
+{
+ "id": "c5e44bee",
+ "cfg": {
+  "fam": "cnx_t_fpn",
+  "kind": "fpn",
+  "arch": "convnext_tiny.fb_in22k_ft_in1k",
+  "size": 160,
+  "lr_bb": 0.0001,
+  "lam": 0.5,
+  "smoothing": 0.1,
+  "drop": 0.1,
+  "lr_head": 0.001,
+  "wd": 0.05,
+  "cache": "tight"
+ },
+ "epochs": 3,
+ "fold": 0,
+ "frac": 0.5,
+ "tta": 1,
+ "status": "ok",
+ "val_f1": 0.771222581591224,
+ "val_per_class": [
+  0.7934,
+  0.6411,
+  0.7418,
+  0.9086
+ ],
+ "sec_per_epoch_full": 270.0133086840312,
+ "sec_total": 429.41080236434937
+}

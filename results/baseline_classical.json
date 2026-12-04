@@ -1,0 +1,249 @@
+{
+ "majority_class": {
+  "macro_f1": 0.2171861323590973,
+  "balanced_acc": 0.25,
+  "per_class_f1": {
+   "no-damage": 0.8687445294363892,
+   "minor-damage": 0.0,
+   "major-damage": 0.0,
+   "destroyed": 0.0
+  },
+  "confusion": [
+   [
+    11414,
+    0,
+    0,
+    0
+   ],
+   [
+    1328,
+    0,
+    0,
+    0
+   ],
+   [
+    1070,
+    0,
+    0,
+    0
+   ],
+   [
+    1051,
+    0,
+    0,
+    0
+   ]
+  ],
+  "per_event_macro_f1": {
+   "hurricane-florence": 0.21908602150537634,
+   "hurricane-harvey": 0.1764974156278504,
+   "hurricane-matthew": 0.06913674560733385,
+   "hurricane-michael": 0.19914430182808246,
+   "mexico-earthquake": 0.2488391376451078,
+   "midwest-flooding": 0.2423335826477188,
+   "palu-tsunami": 0.23468440594059406,
+   "santa-rosa-wildfire": 0.21818181818181817,
+   "socal-fire": 0.23273346303501946
+  }
+ },
+ "linear_svm": {
+  "macro_f1": 0.4299000231436611,
+  "balanced_acc": 0.5861834863930373,
+  "per_class_f1": {
+   "no-damage": 0.6819872328615043,
+   "minor-damage": 0.30312339989759346,
+   "major-damage": 0.33206521739130435,
+   "destroyed": 0.4024242424242424
+  },
+  "confusion": [
+   [
+    6143,
+    1762,
+    1626,
+    1883
+   ],
+   [
+    229,
+    592,
+    299,
+    208
+   ],
+   [
+    157,
+    149,
+    611,
+    153
+   ],
+   [
+    72,
+    75,
+    74,
+    830
+   ]
+  ],
+  "per_event_macro_f1": {
+   "hurricane-florence": 0.3806749099839134,
+   "hurricane-harvey": 0.3192830307974888,
+   "hurricane-matthew": 0.3382536777074951,
+   "hurricane-michael": 0.26928292741189,
+   "mexico-earthquake": 0.1790324240670848,
+   "midwest-flooding": 0.30861139768423596,
+   "palu-tsunami": 0.2715699203710912,
+   "santa-rosa-wildfire": 0.3726966130884041,
+   "socal-fire": 0.3461836335406985
+  }
+ },
+ "random_forest": {
+  "macro_f1_mean": 0.4788283464710175,
+  "macro_f1_std": 0.001364025162585396,
+  "runs": [
+   {
+    "macro_f1": 0.48066506249121055,
+    "balanced_acc": 0.6201475296971262,
+    "per_class_f1": {
+     "no-damage": 0.7393926568617077,
+     "minor-damage": 0.3497822931785196,
+     "major-damage": 0.3795527156549521,
+     "destroyed": 0.45393258426966293
+    },
+    "confusion": [
+     [
+      6988,
+      1847,
+      1170,
+      1409
+     ],
+     [
+      235,
+      723,
+      220,
+      150
+     ],
+     [
+      183,
+      151,
+      594,
+      142
+     ],
+     [
+      82,
+      85,
+      76,
+      808
+     ]
+    ],
+    "per_event_macro_f1": {
+     "hurricane-florence": 0.3713810552582818,
+     "hurricane-harvey": 0.37116075969705076,
+     "hurricane-matthew": 0.34471947754771104,
+     "hurricane-michael": 0.29948224740930424,
+     "mexico-earthquake": 0.17851500183651206,
+     "midwest-flooding": 0.30878795174569823,
+     "palu-tsunami": 0.31161895903101017,
+     "santa-rosa-wildfire": 0.41156110892759834,
+     "socal-fire": 0.3172671241580887
+    },
+    "oob_error": 0.3898451284061949,
+    "seed": 0
+   },
+   {
+    "macro_f1": 0.4784205789642834,
+    "balanced_acc": 0.615298733920405,
+    "per_class_f1": {
+     "no-damage": 0.740697735789307,
+     "minor-damage": 0.34577603143418467,
+     "major-damage": 0.3751576292559899,
+     "destroyed": 0.45205091937765207
+    },
+    "confusion": [
+     [
+      7017,
+      1797,
+      1208,
+      1392
+     ],
+     [
+      242,
+      704,
+      225,
+      157
+     ],
+     [
+      183,
+      156,
+      595,
+      136
+     ],
+     [
+      91,
+      87,
+      74,
+      799
+     ]
+    ],
+    "per_event_macro_f1": {
+     "hurricane-florence": 0.35998055553605646,
+     "hurricane-harvey": 0.3735465785755181,
+     "hurricane-matthew": 0.34998326941875335,
+     "hurricane-michael": 0.29991280297736445,
+     "mexico-earthquake": 0.1785687968715009,
+     "midwest-flooding": 0.31482460584606103,
+     "palu-tsunami": 0.3169910969187056,
+     "santa-rosa-wildfire": 0.40536428419485215,
+     "socal-fire": 0.3085185562237641
+    },
+    "oob_error": 0.3917271123309155,
+    "seed": 1
+   },
+   {
+    "macro_f1": 0.4773993979575586,
+    "balanced_acc": 0.6140433480547377,
+    "per_class_f1": {
+     "no-damage": 0.7398099260823654,
+     "minor-damage": 0.3469138814344962,
+     "major-damage": 0.37532133676092544,
+     "destroyed": 0.44755244755244755
+    },
+    "confusion": [
+     [
+      7006,
+      1812,
+      1154,
+      1442
+     ],
+     [
+      243,
+      711,
+      225,
+      149
+     ],
+     [
+      194,
+      159,
+      584,
+      133
+     ],
+     [
+      83,
+      89,
+      79,
+      800
+     ]
+    ],
+    "per_event_macro_f1": {
+     "hurricane-florence": 0.3571825521652511,
+     "hurricane-harvey": 0.36136824127430084,
+     "hurricane-matthew": 0.34113572480256993,
+     "hurricane-michael": 0.30480866179325206,
+     "mexico-earthquake": 0.18108961390447417,
+     "midwest-flooding": 0.31822866903512065,
+     "palu-tsunami": 0.31373793754053575,
+     "santa-rosa-wildfire": 0.407092607524668,
+     "socal-fire": 0.31339558851241095
+    },
+    "oob_error": 0.3896686924132523,
+    "seed": 2
+   }
+  ]
+ }
+}

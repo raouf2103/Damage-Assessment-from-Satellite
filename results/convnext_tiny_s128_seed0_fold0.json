@@ -1,0 +1,116 @@
+{
+  "args": {
+    "cache": "/kaggle/input/datasets/de3xishere/xbd-crops-dataset/xbd_cache",
+    "out": "/kaggle/working/ft_convnext",
+    "train_split": "train_bal",
+    "test_split": "test",
+    "arch": "convnext_tiny.fb_in22k_ft_in1k",
+    "size": 128,
+    "epochs": 12,
+    "bs": 64,
+    "lr_bb": 0.0001,
+    "lr_head": 0.001,
+    "wd": 0.05,
+    "drop": 0.2,
+    "smoothing": 0.1,
+    "lam": 1.0,
+    "sampler": false,
+    "class_weights": false,
+    "folds": 5,
+    "run_folds": [
+      0
+    ],
+    "eval_every": 3,
+    "tta": 8,
+    "seed": 0,
+    "no_pretrained": false
+  },
+  "val": {
+    "macro_f1": 0.7547158033454215,
+    "per_class_f1": [
+      0.7752,
+      0.6,
+      0.7388,
+      0.9049
+    ],
+    "confusion": [
+      [
+        1878,
+        456,
+        44,
+        39
+      ],
+      [
+        357,
+        1280,
+        367,
+        56
+      ],
+      [
+        50,
+        387,
+        1659,
+        113
+      ],
+      [
+        143,
+        84,
+        212,
+        3077
+      ]
+    ]
+  },
+  "test": {
+    "macro_f1": 0.7386216710907885,
+    "per_class_f1": [
+      0.9287,
+      0.5403,
+      0.6686,
+      0.8169
+    ],
+    "confusion": [
+      [
+        10103,
+        947,
+        236,
+        128
+      ],
+      [
+        178,
+        901,
+        204,
+        45
+      ],
+      [
+        40,
+        139,
+        813,
+        78
+      ],
+      [
+        23,
+        20,
+        109,
+        899
+      ]
+    ],
+    "macro_f1_prior_corrected": 0.7617077045620277,
+    "per_class_f1_prior_corrected": [
+      0.9455,
+      0.5679,
+      0.6992,
+      0.8343
+    ]
+  },
+  "test_per_event_macro_f1": {
+    "hurricane-florence": 0.7529852550157118,
+    "hurricane-harvey": 0.5931537308982593,
+    "hurricane-matthew": 0.5992116320226866,
+    "hurricane-michael": 0.4652482896406286,
+    "mexico-earthquake": 0.3317299718029524,
+    "midwest-flooding": 0.5950399781299063,
+    "palu-tsunami": 0.5156430809228514,
+    "santa-rosa-wildfire": 0.5366656694743862,
+    "socal-fire": 0.45024811838736545
+  }
+}

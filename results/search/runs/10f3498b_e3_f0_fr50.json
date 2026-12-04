@@ -1,0 +1,30 @@
+{
+ "id": "10f3498b",
+ "cfg": {
+  "fam": "r50",
+  "kind": "siam",
+  "arch": "resnet50.a1_in1k",
+  "size": 160,
+  "lr_bb": 0.0004,
+  "lam": 0.5,
+  "smoothing": 0.1,
+  "drop": 0.3,
+  "lr_head": 0.001,
+  "wd": 0.05,
+  "cache": "tight"
+ },
+ "epochs": 3,
+ "fold": 0,
+ "frac": 0.5,
+ "tta": 1,
+ "status": "ok",
+ "val_f1": 0.7525141742634563,
+ "val_per_class": [
+  0.7687,
+  0.6228,
+  0.7125,
+  0.906
+ ],
+ "sec_per_epoch_full": 151.84878714879355,
+ "sec_total": 250.81253862380981
+}

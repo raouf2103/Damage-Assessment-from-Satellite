@@ -1,0 +1,32 @@
+{
+ "id": "c5e44bee",
+ "cfg": {
+  "fam": "cnx_t_fpn",
+  "kind": "fpn",
+  "arch": "convnext_tiny.fb_in22k_ft_in1k",
+  "size": 160,
+  "lr_bb": 0.0001,
+  "lam": 0.5,
+  "smoothing": 0.1,
+  "drop": 0.1,
+  "lr_head": 0.001,
+  "wd": 0.05,
+  "cache": "tight"
+ },
+ "epochs": 8,
+ "fold": 4,
+ "frac": 1.0,
+ "tta": 4,
+ "status": "ok",
+ "val_f1": 0.7394712386323636,
+ "val_per_class": [
+  0.7953,
+  0.6151,
+  0.6956,
+  0.8518
+ ],
+ "sec_per_epoch_full": 235.09229046106339,
+ "sec_total": 2075.3822572231293,
+ "probs": "/kaggle/working/search/probs/c5e44bee_e8_f4_fr100.npz",
+ "test_f1_monitor": 0.7351264912147267
+}

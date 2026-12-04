@@ -1,0 +1,30 @@
+{
+ "id": "542db122",
+ "cfg": {
+  "fam": "dino_s",
+  "kind": "siam",
+  "arch": "vit_small_patch14_dinov2.lvd142m",
+  "size": 182,
+  "lr_bb": 3e-05,
+  "lam": 1.0,
+  "smoothing": 0.1,
+  "drop": 0.3,
+  "lr_head": 0.001,
+  "wd": 0.05,
+  "cache": "z96"
+ },
+ "epochs": 3,
+ "fold": 0,
+ "frac": 0.5,
+ "tta": 1,
+ "status": "ok",
+ "val_f1": 0.7541998627923878,
+ "val_per_class": [
+  0.7802,
+  0.6172,
+  0.7146,
+  0.9049
+ ],
+ "sec_per_epoch_full": 248.01734113693237,
+ "sec_total": 394.5377290248871
+}

@@ -1,0 +1,110 @@
+{
+  "n_models": 2,
+  "models": [
+    {
+      "fam": "dino_s",
+      "kind": "siam",
+      "arch": "vit_small_patch14_dinov2.lvd142m",
+      "size": 154,
+      "lr_bb": 5e-05,
+      "lam": 1.0,
+      "smoothing": 0.1,
+      "drop": 0.3,
+      "lr_head": 0.001,
+      "wd": 0.05,
+      "cache": "tight"
+    },
+    {
+      "fam": "cnx_t_fpn",
+      "kind": "fpn",
+      "arch": "convnext_tiny.fb_in22k_ft_in1k",
+      "size": 160,
+      "lr_bb": 0.0001,
+      "lam": 0.5,
+      "smoothing": 0.1,
+      "drop": 0.1,
+      "lr_head": 0.001,
+      "wd": 0.05,
+      "cache": "tight"
+    }
+  ],
+  "chosen_on_oof": "mean+tuned",
+  "candidates": {
+    "mean+prior": {
+      "oof_f1": 0.7307174351721336,
+      "test_f1": 0.78268265428596,
+      "offsets": null
+    },
+    "mean+tuned": {
+      "oof_f1": 0.7368557670662167,
+      "test_f1": 0.7883866685422054,
+      "offsets": [
+        0.0,
+        0.4,
+        0.0,
+        -0.1
+      ]
+    },
+    "stack+prior": {
+      "oof_f1": 0.7264989116440137,
+      "test_f1": 0.7710053678773413,
+      "offsets": null
+    },
+    "stack+tuned": {
+      "oof_f1": 0.733855009116685,
+      "test_f1": 0.7858766200111177,
+      "offsets": [
+        0.0,
+        0.5,
+        0.2,
+        -0.3
+      ]
+    }
+  },
+  "final": {
+    "test_macro_f1": 0.7883866685422054,
+    "per_class_f1": [
+      0.955,
+      0.598,
+      0.7409,
+      0.8596
+    ],
+    "confusion": [
+      [
+        10985,
+        346,
+        57,
+        26
+      ],
+      [
+        419,
+        790,
+        102,
+        17
+      ],
+      [
+        113,
+        143,
+        775,
+        39
+      ],
+      [
+        74,
+        35,
+        88,
+        854
+      ]
+    ],
+    "per_event_macro_f1": {
+      "hurricane-florence": 0.516873590548093,
+      "hurricane-harvey": 0.5906265178901929,
+      "hurricane-matthew": 0.6556167167687195,
+      "hurricane-michael": 0.5017498395919509,
+      "mexico-earthquake": 0.33178551686014374,
+      "midwest-flooding": 0.4852041594491835,
+      "palu-tsunami": 0.53129543467431,
+      "santa-rosa-wildfire": 0.4894875011983132,
+      "socal-fire": 0.4658978154265002
+    }
+  }
+}

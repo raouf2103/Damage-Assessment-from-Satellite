@@ -1,0 +1,18 @@
+{
+  "hurricanes": {
+    "per_event": {
+      "hurricane-matthew": 0.39247239699585423,
+      "hurricane-michael": 0.2711817144234655,
+      "hurricane-harvey": 0.2263658626209346
+    },
+    "mean": 0.2966733246800848
+  },
+  "all": {
+    "per_event": {
+      "hurricane-matthew": 0.30000772937614173,
+      "hurricane-michael": 0.3872415910892732,
+      "hurricane-harvey": 0.23586663765745625
+    },
+    "mean": 0.3077053193742904
+  }
+}

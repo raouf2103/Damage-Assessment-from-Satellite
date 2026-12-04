@@ -1,0 +1,22 @@
+# data and caches (share them as a Kaggle dataset, not in git)
+data/*
+!data/.gitkeep
+cache/
+crops/
+embeddings/
+*.npy
+*.npz
+*.pt
+*.pth
+*.pkl
+*.joblib
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+# os / editor
+.DS_Store
+.vscode/
+.idea/

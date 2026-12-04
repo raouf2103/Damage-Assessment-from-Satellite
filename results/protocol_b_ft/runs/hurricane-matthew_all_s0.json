@@ -1,0 +1,52 @@
+{
+ "name": "hurricane-matthew_all_s0",
+ "held": "hurricane-matthew",
+ "variant": "all",
+ "seed": 0,
+ "steps": 3000,
+ "alpha": 1.0,
+ "id": "c6dfc61b",
+ "n_train": 54689,
+ "n_test": 1128,
+ "macro_f1": 0.30000772937614173,
+ "per_class_f1": [
+  0.34,
+  0.2207,
+  0.0377,
+  0.6016
+ ],
+ "majority_macro_f1": 0.18261114237478898,
+ "confusion": [
+  [
+   119,
+   14,
+   28,
+   20
+  ],
+  [
+   379,
+   83,
+   30,
+   157
+  ],
+  [
+   18,
+   3,
+   3,
+   71
+  ],
+  [
+   3,
+   3,
+   3,
+   194
+  ]
+ ],
+ "test_class_counts": [
+  181,
+  649,
+  95,
+  203
+ ],
+ "sec_total": 832.3594868183136
+}
